@@ -1,0 +1,8 @@
+{
+  "name": "Cinematic AI Studio",
+  "description": "An AI-powered cinematic video production platform combining multi-agent orchestration, Scene IR, HyperFrames, Remotion, code-driven documentary rendering, and FFmpeg finishing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
